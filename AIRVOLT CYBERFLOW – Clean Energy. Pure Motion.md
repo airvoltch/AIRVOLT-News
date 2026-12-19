@@ -1,0 +1,105 @@
+AIRVOLT
+
+19:49:28
+
+AIR · VERTICAL · REVOLUTION · SWITZERLAND
+
+# AIRVOLT
+
+CYBERFLOW
+
+CLEAN ENERGY. PURE MOTION.
+
+▮ SYSTEM VERSIEGELT · ENTSCHLÜSSELUNG 22.12.2026 · 10:53 UHR
+
+**02** TAGE
+
+**15** STD
+
+**03** MIN
+
+**31** SEK
+
+✔ ENTSCHLÜSSELT · WILLKOMMEN IM CYBERFLOW
+
+ELECTRIC POWER ◆ COLD PLASMA DRIVE ◆ VERTICAL LIFT ◆ SUSTAINABLE FUTURE ◆ SWISS PRECISION ◆ ELECTRIC POWER ◆ COLD PLASMA DRIVE ◆ VERTICAL LIFT ◆ SUSTAINABLE FUTURE ◆ SWISS PRECISION ◆
+
+01 // ENTHÜLLUNG
+
+### DAS DESIGN
+
+ENCRYPTED 0x4A1R
+
+ENCRYPTED 0x7V0L
+
+ENCRYPTED 0x2T9C
+
+ENCRYPTED 0x5F1X
+
+02 // VERGLEICH
+
+### AIRVOLT vs. TESLA ROADSTER
+
+#### STRASSE · TEMPO
+
+*AIRVOLT*
+
+140 km/h
+
+*TESLA*
+
+über 400 km/h
+
+#### STRASSE · REICHWEITE
+
+*AIRVOLT*
+
+3’000 km
+
+*TESLA*
+
+ca. 1’000 km (620 mi)
+
+#### STRASSE · 0–100 KM/H (KÜRZER = BESSER)
+
+*AIRVOLT*
+
+20–25 s (geschätzt)
+
+*TESLA*
+
+1,9 s
+
+#### FLUG · TEMPO
+
+*AIRVOLT*
+
+200 km/h
+
+*TESLA*
+
+kein Flug
+
+#### FLUG · DAUER
+
+*AIRVOLT*
+
+30–45 min
+
+*TESLA*
+
+kein Flug
+
+#### FLUG · REICHWEITE
+
+*AIRVOLT*
+
+30–50 km
+
+*TESLA*
+
+kein Flug
+
+AIRVOLT: Konzept- und Zielwerte der Designstudie (eigene Berechnungen und Schätzungen). Tesla Roadster: Herstellerangaben (Roadster der 2. Generation; Produktion noch nicht gestartet, Werte nicht unabhängig getestet). Neuere Tesla-Ankündigungen können abweichen.
+
+© 2026 AIRVOLT · CYBERFLOW · MADE IN SWITZERLAND · KONZEPTSTUDIE
